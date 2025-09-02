@@ -1,16 +1,10 @@
-## Hi there 👋
-
-<!--
-**Mazen628/Mazen628** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Mazen Alhajjar
+## Hobby's
+*Paardrijden en boksen*
+## Studierichting
+**Ik deed in mijn eerste vier jaar economie en in vijfde jaar heb ik applicatie en databeheer gedaan**
+## Afbeelding
+ [![Colosseum in Rome](https://images.pexels.com/photos/2676642/pexels-photo-2676642.jpeg)](https://github.com/Mazen628?tab=repositories)
+ ## Oneliner 
+ **JUST DO IT** **:wink:**  *(NIKE)*
+ 
